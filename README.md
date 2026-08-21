@@ -27,7 +27,6 @@ Meu objetivo é construir uma base sólida em programação enquanto desenvolvo 
 
 ## Contato
 
-## Contato
+[![GitHub](https://img.shields.io/badge/GitHub-pedrobastos--dev-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pedrobastos-dev)
 
-- **GitHub:** [@pedrobastos-dev](https://github.com/pedrobastos-dev)
-- **LinkedIn:** [pedrohbastos80](https://www.linkedin.com/in/pedrohbastos80/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Pedro_Bastos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedrohbastos80/)
