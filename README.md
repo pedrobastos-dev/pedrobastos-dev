@@ -16,7 +16,6 @@ Meu objetivo é construir uma base sólida em programação enquanto desenvolvo 
 
 - Código de Rede Social
 - Estruturas de Dados
-- Matrizes em C
 
 ## Atualmente aprendendo
 
