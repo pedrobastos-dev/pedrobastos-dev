@@ -10,7 +10,7 @@ Me chamo Pedro Bastos, tenho 19 anos e moro em Teresina - PI. Atualmente curso I
  
 #
 
-<img align="right" alt="" height="190px" src="./src/edgerunners.gif">
+<img align="right" alt="" height="190px" src="./src/Gif_Mario.gif">
 
 <h3 align="left">Connect with me!</h3>
 
